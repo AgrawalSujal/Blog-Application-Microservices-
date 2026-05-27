@@ -1,0 +1,14 @@
+import express from "express";
+import isAuth from "../middleware/isAuth.js";
+import uploadFile from "../middleware/multer.js";
+import { createBlog, deleteBlog } from "../controllers/author.js";
+
+const router = express.Router();
+
+router.post('/blog/new', isAuth, uploadFile, createBlog);
+router.post('/blog/:id', isAuth, uploadFile, createBlog);
+router.delete('/blog/:id', isAuth, deleteBlog);
+
+
+
+export default router;
