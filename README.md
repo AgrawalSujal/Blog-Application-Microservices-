@@ -9,7 +9,6 @@
 
 A full-stack blog platform built as a microservices system. It separates user identity, content creation, and content delivery into dedicated services to keep responsibilities clean and enable independent scaling. The frontend delivers a modern reading experience with search, filtering, rich-text authoring, and saved posts.
 
-Problem statement: provide a clean, multi-service blog platform that supports Google-based authentication, rich content creation, and fast read performance via caching.
 
 Key highlights:
 - Three backend services (user, author, blog) with clear boundaries.
@@ -184,7 +183,6 @@ Do not commit real secrets. Use the keys below as a reference.
 | CLOUD_API_KEY | Cloudinary API key |
 | CLOUD_API_SECRET | Cloudinary API secret |
 
-# API Documentation
 
 Base URLs:
 - user service: http://localhost:5000
@@ -243,7 +241,6 @@ Tables are initialized on author service startup:
 
 # Future Improvements
 - Wire the blog service RabbitMQ consumer into the server startup and align queue naming with the author service publisher.
-- Move service base URLs and OAuth client ID into frontend environment variables.
 - Add dedicated profile pages and edit UI on the frontend.
 - Add tests (unit + integration) for each service.
 - Add rate limiting and request validation.
